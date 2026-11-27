@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Student Records App
 
 A Flutter app for managing student records on mobile devices. Student information is saved locally in SQLite, so it remains available after the app closes.
@@ -62,3 +63,7 @@ The app creates a local SQLite database named `student_records.db` on the device
 ## License
 
 No license has been specified yet.
+=======
+# Student_Record_App
+A Flutter mobile app that stores and manages student information on the device using SQLite.
+>>>>>>> origin/ghulame.mustafa.33886305
